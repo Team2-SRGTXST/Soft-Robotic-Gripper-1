@@ -1,0 +1,582 @@
+{
+  "project": "Soft Robotic Gripper",
+  "robot": "UR7e",
+  "computer": "Raspberry Pi 5",
+  "ros": "ROS 2 Jazzy",
+  "created": "2026-12-05T17:44:54.711914",
+  "main_automation": "SRG_APPLE_AUTOMATIC_NEW_YOLO_V18.py",
+  "new_yolo_model": "srg_apple_retraining/runs/apple_finetune/weights/best.pt",
+  "files": [
+    {
+      "path": "Desktop/peach_apple_detector_v10_best.pt",
+      "bytes": 5507290,
+      "sha256": "c2f2529c0e4f59874c234ebed4a4496fcfaa53e41294ebc183af2c6a9c9e6d4f"
+    },
+    {
+      "path": "SRG_APPLE_ALIGNMENT_CHECK.py",
+      "bytes": 3870,
+      "sha256": "b18d293c994cd033d867fd9d3812e27b89294fbef5d07e82c425e2d728e1150d"
+    },
+    {
+      "path": "SRG_APPLE_ALL_MOVES_70_V15.py",
+      "bytes": 78624,
+      "sha256": "b22cd45597b1ba6764e9b0128050d362b659f5169cacfe24fd44ef2f0457c5ec"
+    },
+    {
+      "path": "SRG_APPLE_AUTOMATIC_NEW_YOLO_V18.py",
+      "bytes": 85157,
+      "sha256": "9415cace7347e4c5378916778fff154c4242d507e2a2133937f6ad147ecb38ab"
+    },
+    {
+      "path": "SRG_APPLE_AUTO_ALIGN_FULL_CYCLE_V6.py",
+      "bytes": 68748,
+      "sha256": "d00b3fda08c4a8b6babb4bb9681be8caf7dbccbe9f8b73c44b4cae63aa9be433"
+    },
+    {
+      "path": "SRG_APPLE_AUTO_ALIGN_FULL_CYCLE_V7.py",
+      "bytes": 69688,
+      "sha256": "add57abf436c7e513dd9203a9387059c3b1f55a192e035460ce9790c65b9a898"
+    },
+    {
+      "path": "SRG_APPLE_AUTO_ALIGN_FULL_CYCLE_V8.py",
+      "bytes": 69718,
+      "sha256": "ef5c904e31f5cf0d33f6503876580e14cba6aac7819ee1faec552d9423eaefd6"
+    },
+    {
+      "path": "SRG_APPLE_AUTO_ALIGN_TRAVEL_70_MULTISIZE_V12.py",
+      "bytes": 71808,
+      "sha256": "ec26c404f4c73d4ee0f17eedd07aecd37d0c4adde81f5936e5ecaf746b026c54"
+    },
+    {
+      "path": "SRG_APPLE_AUTO_ALIGN_TRAVEL_70_OPEN_1_5S_V11.py",
+      "bytes": 70128,
+      "sha256": "d098a48a2d6caa790dfc27ecaf827b3f2a54b5a6ddd2744b0863fc6a4e920fa9"
+    },
+    {
+      "path": "SRG_APPLE_AUTO_ALIGN_TRAVEL_70_V10.py",
+      "bytes": 70139,
+      "sha256": "f26c03c1245511189f7e4d3595cf3927e3a2c707e984912df29278e0b64c3e27"
+    },
+    {
+      "path": "SRG_APPLE_FIRST_PHOTO_FIX_V16.py",
+      "bytes": 82869,
+      "sha256": "272ea98b61e0e308cab356cc759791d23d9fee69c23f9fe6d9a901f619026adf"
+    },
+    {
+      "path": "SRG_APPLE_FIRST_PHOTO_FIX_V17.py",
+      "bytes": 82962,
+      "sha256": "4354b4f269a1f9cf119a08b77520cc7566f62b213e85e95770f823cacd157537"
+    },
+    {
+      "path": "SRG_APPLE_FIRST_PHOTO_PUMP_FIX_V17.py",
+      "bytes": 85058,
+      "sha256": "b58bbe3b08332dd54d8969b226095113c9d1f5df7c539ddff6c6a8efadec7308"
+    },
+    {
+      "path": "SRG_APPLE_FULL_CYCLE_OPEN_BEFORE_PHOTO_V3.py",
+      "bytes": 64300,
+      "sha256": "0b356e17e163373b26e46bf3b11fed1de6d7da8904d54eb66f8045ee6e1766a9"
+    },
+    {
+      "path": "SRG_APPLE_NO_KEYBOARD_DRY_RUN_V4.py",
+      "bytes": 65199,
+      "sha256": "706a0c3119961d1bae962a66dcc7bbd96450c3972d2ad0f94a4b82db0245f0f7"
+    },
+    {
+      "path": "SRG_APPLE_NO_PROMPTS_PUMP_GATED_V5.py",
+      "bytes": 68301,
+      "sha256": "d184bb719dd58ed2ef158d8b30979e5f00e06fa5a280284379758d20e64b0e11"
+    },
+    {
+      "path": "SRG_APPLE_OPENCV_FALLBACK_V13.py",
+      "bytes": 76794,
+      "sha256": "d05c72690958ba0cc77e9a5028128a3d8301872612840d26e0f71edfdf45e728"
+    },
+    {
+      "path": "SRG_APPLE_RETRAIN_PI.py",
+      "bytes": 7648,
+      "sha256": "5ea1052232d74ab5024ab8cdeef754b9250b72d3d426da8091d20c52154f5715"
+    },
+    {
+      "path": "SRG_APPLE_RETURN_HOME.py",
+      "bytes": 15231,
+      "sha256": "ce9ee4860abd8ce454c808d92d404b36930d408453e3e4d73aa16321ba3dcd2c"
+    },
+    {
+      "path": "SRG_APPLE_SECOND_IMAGE_MOVE.py",
+      "bytes": 10224,
+      "sha256": "a8007557bf10db78f76f50b308d86b6d3dbf9d37237cc0a943cb4e08c7bd476f"
+    },
+    {
+      "path": "SRG_APPLE_SUPERVISED_FULL_CYCLE.py",
+      "bytes": 61942,
+      "sha256": "d6efed627180f7f9e8cc8cba12627aa994e18153701d2ac3ca9fb667434d0956"
+    },
+    {
+      "path": "SRG_AUTOMATIC_APPLE_THRESHOLDS.py",
+      "bytes": 59591,
+      "sha256": "6ae62798648a006a18ba5f1e528d2237c9b4e234395321d21d0b9d400504374f"
+    },
+    {
+      "path": "SRG_AUTOMATIC_APPLE_UPDATED.py",
+      "bytes": 59103,
+      "sha256": "d3291aecc2565ca95ddafca96663df4d221f805ed417e27a95a844ac22c9d489"
+    },
+    {
+      "path": "SRG_AUTOMATIC_PICKUP.py",
+      "bytes": 54711,
+      "sha256": "eb8b3bcd2e951fb9ef7e96fe7d73fcf98a6e5d93acf673ab77bfdb9d96941f19"
+    },
+    {
+      "path": "SRG_AUTOMATIC_PICKUP_backup.py",
+      "bytes": 54711,
+      "sha256": "eb8b3bcd2e951fb9ef7e96fe7d73fcf98a6e5d93acf673ab77bfdb9d96941f19"
+    },
+    {
+      "path": "SRG_CORNER_A_HEIGHT_TEST.py",
+      "bytes": 4342,
+      "sha256": "cafb391b4a3be88e7eaaa1ba3a225bc0239734dcf6826d120293036c3594e67e"
+    },
+    {
+      "path": "SRG_CORNER_A_TO_HOME.py",
+      "bytes": 15229,
+      "sha256": "088de7fdf8c37460b5fce3db085554f2d2d15c6a1458e0c8bc41e731cb0c233a"
+    },
+    {
+      "path": "SRG_CORNER_B_TO_HOME.py",
+      "bytes": 15228,
+      "sha256": "bb86d1ddae35483a3a6d1eccc37144d742d0aa72c9cbeb9f68e6425b2618645e"
+    },
+    {
+      "path": "SRG_CORNER_C_LIFT.py",
+      "bytes": 15402,
+      "sha256": "c0a6dd6891c76fd0f68a1ecc0d7d78a44e50bddea6d4aeb56dc542593dacd87a"
+    },
+    {
+      "path": "SRG_CORNER_C_TO_HOME.py",
+      "bytes": 13519,
+      "sha256": "c690205dd9ca47826babf5050c4a2efe9ad3dec3cbd2bc610a3aff9d00c941b2"
+    },
+    {
+      "path": "SRG_CORNER_D_TO_HOME.py",
+      "bytes": 15229,
+      "sha256": "fa7dcd2e82df63d3006f172b7456239175475273de51825de13326928e5c1317"
+    },
+    {
+      "path": "SRG_DROPOFF_TO_HOME.py",
+      "bytes": 15227,
+      "sha256": "7a1f0bba5805ff10101b5c502c28640322264b244f1221362788e9e37d5972ce"
+    },
+    {
+      "path": "SRG_EXECUTE_CORNER_A_DESCENT.py",
+      "bytes": 10220,
+      "sha256": "ee3a09fe1a6a6e4d2c92d90130aab4b01c8ee39411eff48f7c97dc351305864e"
+    },
+    {
+      "path": "SRG_EXECUTE_CORNER_B_DESCENT.py",
+      "bytes": 10219,
+      "sha256": "3e4ba5ff843641867be7abaffb3b51e3fcf75b98183a32c8dd8c88c0fe2c23f1"
+    },
+    {
+      "path": "SRG_EXECUTE_CORNER_C_DESCENT.py",
+      "bytes": 10219,
+      "sha256": "607f60f46072e6ba3114d5a0a67084c91d0dd9b4050529e16c73823496f3d479"
+    },
+    {
+      "path": "SRG_EXECUTE_CORNER_D_DESCENT.py",
+      "bytes": 10220,
+      "sha256": "388e4ab01f3cd8731fe7dc04f2bf9e69fd6ada66677b36b711e9af395514bd2e"
+    },
+    {
+      "path": "SRG_EXECUTE_DROPOFF_DESCENT.py",
+      "bytes": 10218,
+      "sha256": "9c3d1959b49aca03a185bcf0610eca7328ffa47d8dabc8a81803b2cb5c962533"
+    },
+    {
+      "path": "SRG_EXECUTE_VERTICAL_DESCENT.py",
+      "bytes": 10224,
+      "sha256": "cd8f3de53d12eec27d72750c57f323cc951363cc41df68f6eb896857afbcee2e"
+    },
+    {
+      "path": "SRG_MOVE_1_PICTURE_HEIGHT.py",
+      "bytes": 2429,
+      "sha256": "9b06953c4b3cf55680090143f55912cd4eccaf44c4febc8c1bc50f2c435a60e8"
+    },
+    {
+      "path": "SRG_MOVE_2_FREE_DESCENT_PLAN.py",
+      "bytes": 7151,
+      "sha256": "afde342890ef9d7ca3e4c85644cd5c5179452bcb119aca37d24a652877c2dd81"
+    },
+    {
+      "path": "SRG_MOVE_3_STRAIGHT_DESCENT_PLAN.py",
+      "bytes": 9155,
+      "sha256": "048c16dff85019bdd4a6f163f0fd712c6d6061b5a47d210564369c70634cb36a"
+    },
+    {
+      "path": "SRG_MOVE_4_REFERENCE_PLAN.py",
+      "bytes": 14081,
+      "sha256": "1541959c712406bcff84d80cf680666a87b1b443b5bdffd9b342a7cff30f082e"
+    },
+    {
+      "path": "SRG_MOVE_4_REFERENCE_PLAN_BACKUP.py",
+      "bytes": 12386,
+      "sha256": "ad06a9bf97f9a20029af91a13ccc197cbc40b977da0b137a7bfd25aeafa800bc"
+    },
+    {
+      "path": "SRG_MOVE_CORNER_A.py",
+      "bytes": 12350,
+      "sha256": "fc97ed2f83a777ab680ffb45effbcafc2bc83280ae3b8b916c11077434c38c75"
+    },
+    {
+      "path": "SRG_MOVE_CORNER_A_600.py",
+      "bytes": 12346,
+      "sha256": "bdba53d5113880564ec143908e4a2149e2f71c383c8ab9e37ac893bc5dac9358"
+    },
+    {
+      "path": "SRG_MOVE_CORNER_B_600.py",
+      "bytes": 12351,
+      "sha256": "0ded7a07cbf2db4fded4c4937eb22f560fc8442fea26a68e2e72d56a83bb82b6"
+    },
+    {
+      "path": "SRG_MOVE_CORNER_C_600.py",
+      "bytes": 12352,
+      "sha256": "a79eac85e35a8d6b543ff89449e35feee227b2e0a83f49751ed052fec9db6f1c"
+    },
+    {
+      "path": "SRG_MOVE_CORNER_D_600.py",
+      "bytes": 12353,
+      "sha256": "75e7616dc1239fecae97805cb6d4566c12683ef3b8e91d26a7b6abeff206715b"
+    },
+    {
+      "path": "SRG_MOVE_DROPOFF_600.py",
+      "bytes": 12351,
+      "sha256": "8bb40d477f970faedf3d8207e7ffb5e4b2eb35716eeebed0d6114dd06484e336"
+    },
+    {
+      "path": "SRG_MOVE_TO_APPLE_TEST.py",
+      "bytes": 12355,
+      "sha256": "672481224566a23b61c34083f81d893114fc6500f92a0217397ca6140b1cb6e5"
+    },
+    {
+      "path": "SRG_POINT_1.py",
+      "bytes": 1597,
+      "sha256": "57381c16ac0fe55e971fe5ba8f383b9c1bed9a4a0bbb53ffa3b44adf87afaf07"
+    },
+    {
+      "path": "SRG_POINT_1_APPROACH.py",
+      "bytes": 12351,
+      "sha256": "0cfd6c625cebe9a0a7039d7f0c72c9330e5d8dcd8f8abd74473446b45703bb4a"
+    },
+    {
+      "path": "SRG_POINT_1_DESCENT.py",
+      "bytes": 10207,
+      "sha256": "2a2b5ade2c6000a614744985353b0556adf772b159ce2d8365e109159a84b616"
+    },
+    {
+      "path": "SRG_POINT_1_RETURN.py",
+      "bytes": 15225,
+      "sha256": "96e30a54bf38f99d854ed5b5afc7349ec3ac5373c183e79e344c160865ac5b22"
+    },
+    {
+      "path": "SRG_POINT_2.py",
+      "bytes": 1598,
+      "sha256": "f60863adb6b977537c26db577ee9b92253808cabc0b65fd6442f37458bf607eb"
+    },
+    {
+      "path": "SRG_POINT_2_APPROACH.py",
+      "bytes": 12350,
+      "sha256": "e79352abbbd567cc267ff59181dda4c6f59b5321c2b56211c27e0fad18c844e7"
+    },
+    {
+      "path": "SRG_POINT_2_DESCENT.py",
+      "bytes": 10206,
+      "sha256": "6c0d348f4bb095d909c93946f6a7af2171120f48a44697f2a7e1f66fac10e8b0"
+    },
+    {
+      "path": "SRG_POINT_2_RETURN.py",
+      "bytes": 15224,
+      "sha256": "aae29a231a503c34e42eed3412532f471e4be36486b8503c16fdb10f92d8a0dd"
+    },
+    {
+      "path": "SRG_POINT_3.py",
+      "bytes": 1598,
+      "sha256": "ec34ef356ba4ed773d0d4bf35103d94a7e60a5807ea7719b4296fd1501b1810b"
+    },
+    {
+      "path": "SRG_POINT_3_APPROACH.py",
+      "bytes": 12351,
+      "sha256": "acf2a3930c411dea519fa0d4552ba6fb313d02f543b648e13377798f49861c77"
+    },
+    {
+      "path": "SRG_POINT_3_DESCENT.py",
+      "bytes": 10207,
+      "sha256": "83263323a8995bc8f211e72424561fc637515d110086a208a33b2350213cf940"
+    },
+    {
+      "path": "SRG_POINT_3_RETURN.py",
+      "bytes": 15225,
+      "sha256": "54b1e7587e6e49607b922bca86700bc421650272a4341a5f042e3f2be24b7cc3"
+    },
+    {
+      "path": "SRG_POINT_4.py",
+      "bytes": 1598,
+      "sha256": "7398a8cdda5c9131667b340c23d1778e539bbdf9dad35b1d25c9452c47408e80"
+    },
+    {
+      "path": "SRG_POINT_4_APPROACH.py",
+      "bytes": 12351,
+      "sha256": "e02c8f4d3734a5056106393a428eb9a6dc7755562083003c3139562c63a01616"
+    },
+    {
+      "path": "SRG_POINT_4_DESCENT.py",
+      "bytes": 10207,
+      "sha256": "b57d53fe324bdd09ca4dd849eae6832262fb19b5a76a55bb4a10e62b9fb5b1fd"
+    },
+    {
+      "path": "SRG_POINT_4_RETURN.py",
+      "bytes": 15225,
+      "sha256": "83d6657a5a9b0d9ec54964d9e553ef63595dd66405ac5905bc8f2aa389841dd8"
+    },
+    {
+      "path": "SRG_POINT_5.py",
+      "bytes": 1596,
+      "sha256": "78220ee5e68f702d634ecfad480d9546cda3bec49ed146ae26d0115efff14aca"
+    },
+    {
+      "path": "SRG_POINT_5_APPROACH.py",
+      "bytes": 12351,
+      "sha256": "5a3c27e473c0f4186a8674f45c30b11b6cef59d40f72fe3d167fd27ab4ff3788"
+    },
+    {
+      "path": "SRG_POINT_5_DESCENT.py",
+      "bytes": 10207,
+      "sha256": "0dc193fced47ecbe531ce986522271a918073da9a6925c06e5bfc473d765520e"
+    },
+    {
+      "path": "SRG_POINT_5_RETURN.py",
+      "bytes": 15225,
+      "sha256": "ce49dab8229374cd8dc10e6e0d7008712cc4855bfa3de4627f8c329aef29cd6e"
+    },
+    {
+      "path": "SRG_PUMP_TEST.py",
+      "bytes": 2105,
+      "sha256": "57e5c129f68834ee66034fc0ade3cc9c7b1b1388769611d112d1837c1e13b072"
+    },
+    {
+      "path": "SRG_RETURN_ORIGINAL_HOME.py",
+      "bytes": 15706,
+      "sha256": "3a33c0189984a806bd3f5dea4bb3025c88975d67c84fa2111549f4c2d2607c31"
+    },
+    {
+      "path": "SRG_TEST_CORNER_A_DESCENT.py",
+      "bytes": 6356,
+      "sha256": "65e573f31b579b00b41440b749baae625f1f0e8ff587d9bd4b1a98aa01ff227b"
+    },
+    {
+      "path": "SRG_TEST_DROPOFF.py",
+      "bytes": 7625,
+      "sha256": "bbaa493ed4350983bc79386cf3692d541bc791bba7ff83f7424170fd1e474d8d"
+    },
+    {
+      "path": "SRG_TEST_FULL_VERTICAL_DESCENT.py",
+      "bytes": 7701,
+      "sha256": "d353c93db55f92cc2076c72299fd8a3d2fca70fd391f1f3c8cb83d3c1b16d1cd"
+    },
+    {
+      "path": "SRG_TEST_NEW_WORKSPACE.py",
+      "bytes": 7753,
+      "sha256": "cd2376a03f25205c82e79150386f8c52eff9b32f16f720d286289bad7a70020b"
+    },
+    {
+      "path": "SRG_TEST_PICKUP_DESCENT.py",
+      "bytes": 6249,
+      "sha256": "05ade330ee7724bebf9ccda9800151a4db5c4eabef2e30845d15b505efd0f60e"
+    },
+    {
+      "path": "SRG_TEST_VERTICAL_MOVEIT.py",
+      "bytes": 6253,
+      "sha256": "d39071462fe1d05267d296dbfd366e4c95ea65e3de1efc8b957fa7c0a93a1b51"
+    },
+    {
+      "path": "SRG_TEST_VERTICAL_MOVEIT_BACKUP.py",
+      "bytes": 6252,
+      "sha256": "54bfef5462ef9d1c53c216a51655ffb5a18dd547f2997a2266c976a874a56437"
+    },
+    {
+      "path": "camera_calibration.npz",
+      "bytes": 1774,
+      "sha256": "9b3f91f47a6a500ad2c7fc2c40b31e1118f95238e04d766b82cd842b589c8e58"
+    },
+    {
+      "path": "camera_calibration.py",
+      "bytes": 2911,
+      "sha256": "62190f3e8e60d5c42f366f15ee05ef96b84804265c38975f9829454251896f75"
+    },
+    {
+      "path": "camera_calibration_old.npz",
+      "bytes": 1774,
+      "sha256": "cc9b064c82247a1989c46a310a613ab160862096275df1e33671be6bdee12dea"
+    },
+    {
+      "path": "camera_to_robot_affine.npz",
+      "bytes": 1818,
+      "sha256": "a18a1874d686ed785c47ce0e9779fb7635e5ca5f99b461382b41ade4bf021566"
+    },
+    {
+      "path": "camera_to_robot_affine_NEW_4POINT_TEST_ONLY.npz",
+      "bytes": 1439,
+      "sha256": "10fdeabc2e1ce467aafde07e042f853b5e6985f11b3d83ec84aefecedb780720"
+    },
+    {
+      "path": "camera_to_robot_affine_NEW_5POINT_TEST_ONLY.npz",
+      "bytes": 1479,
+      "sha256": "c846da3264ded4802152b4e6406f3fae9326e13754c9303ec8f8a0d6590e6ca4"
+    },
+    {
+      "path": "camera_to_robot_affine_NEW_6POINT_TEST_ONLY.npz",
+      "bytes": 1509,
+      "sha256": "547a5d80860044cfecf828f246617ac2c769f98b347db5db45f5ed1ad28d33d4"
+    },
+    {
+      "path": "camera_to_robot_affine_NEW_7POINT_TEST_ONLY.npz",
+      "bytes": 1541,
+      "sha256": "78eb1f93afd89d0f43fdaf6f4afbba39d7367440eb3014d83ed5a3af2fef97e6"
+    },
+    {
+      "path": "camera_to_robot_affine_NEW_8POINT_TEST_ONLY.npz",
+      "bytes": 1575,
+      "sha256": "419ba7bb5b2a48456e3a2e15060c3f2b58d7a291b2b3839a2e28f0b7f6f38db1"
+    },
+    {
+      "path": "camera_to_robot_affine_ROTATED_7POINT_TEST_ONLY.npz",
+      "bytes": 1861,
+      "sha256": "098a11094aef8e8f19207122c40384c0c46e938c3b84d189476adb2d596cb8df"
+    },
+    {
+      "path": "camera_to_robot_affine_final.npz",
+      "bytes": 3002,
+      "sha256": "51b8626059c37320b2202a1997e1927b61a7235f90fb5aef9b3e1115570b4a4b"
+    },
+    {
+      "path": "camera_to_robot_affine_v2.npz",
+      "bytes": 1874,
+      "sha256": "5d073f7673bc3921eea5019ca23d8937e5898b090688cdb95fc4120b35b87c03"
+    },
+    {
+      "path": "camera_to_robot_affine_v3_candidate.npz",
+      "bytes": 2188,
+      "sha256": "8e28db45d6585ddadd33f7a8620e13352c98ed9a8ea5320209f3f8d58563d46d"
+    },
+    {
+      "path": "camera_to_robot_calibration.py",
+      "bytes": 2720,
+      "sha256": "789d9e4199f3c8bd8b6ea434aa9e2edccc8208a4cfe2559526ef1d20ee45f766"
+    },
+    {
+      "path": "camera_to_robot_calibration_v3.py",
+      "bytes": 6646,
+      "sha256": "8e83912858981ca887cb7c1954304a98dc822fa906e763164502e8e591b81094"
+    },
+    {
+      "path": "fruit_detection_v10.py",
+      "bytes": 2145,
+      "sha256": "405e0487ab383110f0a22d02b9e956f06b36f95414c8926be75588dd2457875b"
+    },
+    {
+      "path": "fruit_detection_v11.py",
+      "bytes": 8627,
+      "sha256": "34ef728d754294e4c5374444352b407fb174614eeef2184bbdf9f0f79c1e776a"
+    },
+    {
+      "path": "peach_localization_test.py",
+      "bytes": 7891,
+      "sha256": "994a56b853647b9ff1f9e47a159ae3a8205dcb74a876abe95fc75b9d11fdd6d1"
+    },
+    {
+      "path": "peach_robot_localization.py",
+      "bytes": 5476,
+      "sha256": "ba42809826b3a409dde317df82e7a2dd2c6d19e640460e72b6bf0b9fe7de262f"
+    },
+    {
+      "path": "peach_robot_localization_5point.py",
+      "bytes": 5491,
+      "sha256": "e5c92c6a73593cfbb4be2d5bc35cc7e6e6520c08ee0c28f8eded89899491bcfa"
+    },
+    {
+      "path": "peach_robot_localization_6point.py",
+      "bytes": 5491,
+      "sha256": "a2852d9ba873aef5683a8c99ae48c54eddd73b35bc3e626268cb6b79fa7a4064"
+    },
+    {
+      "path": "peach_robot_localization_7point.py",
+      "bytes": 5491,
+      "sha256": "f7a78faf6dd0e21d0e6c2d2d3bf02f76aa1fb24949b97e10fe5a5d043d8c130a"
+    },
+    {
+      "path": "peach_robot_localization_8point.py",
+      "bytes": 5491,
+      "sha256": "64450cd30e8abe7f0bfe391f6324949283dbca112e86f92c6a41ebdbd52f1715"
+    },
+    {
+      "path": "peach_robot_localization_rotated_test.py",
+      "bytes": 5495,
+      "sha256": "a355713f0371c6165df76df6e90dfb3952cd40ba9eafd9444eb3246013716164"
+    },
+    {
+      "path": "peach_robot_localization_test.py",
+      "bytes": 5491,
+      "sha256": "2ba13e2fe6af07d391780b8adbcbf09fb5f53b6d40dde4bcccc60d30450170fa"
+    },
+    {
+      "path": "recalibrate_srg_4_points.py",
+      "bytes": 920,
+      "sha256": "72978885543608a4e1b45c04cf6576e2a107acdf319172bb7ffbafa8070c27bb"
+    },
+    {
+      "path": "srg_apple_automation_results/home_detection_20261203_164940_233690.jpg",
+      "bytes": 487343,
+      "sha256": "427f3890399bc6e0ddf802a035962d898e0d7716b2bcb4f56fba0535b2a4986c"
+    },
+    {
+      "path": "srg_apple_automation_results/home_detection_20261203_165111_318297.jpg",
+      "bytes": 478023,
+      "sha256": "95ea91bb037a62126a8f9d7c6e4159a497874e4631cea9b77e55b527504dd62c"
+    },
+    {
+      "path": "srg_apple_automation_results/home_detection_20261203_172628_373502.jpg",
+      "bytes": 493374,
+      "sha256": "e3d384046ec97811c8f3b174e7c7894484652708242cd628d531fb90b331bd1b"
+    },
+    {
+      "path": "srg_apple_automation_results/lower_image_alignment_1_20261203_172635_304839.jpg",
+      "bytes": 465541,
+      "sha256": "a8c123a4b0a3eeec38036eaa7fd056b2a6266867e535b4f277d3b1916e90545b"
+    },
+    {
+      "path": "srg_apple_automation_results/lower_image_alignment_2_20261203_172641_031565.jpg",
+      "bytes": 470703,
+      "sha256": "5ab416a35fd3fc2c9dc41eda5d4b07737cea7a3be285cf608b8927968ae28ce7"
+    },
+    {
+      "path": "srg_apple_automation_results/lower_image_alignment_3_20261203_172646_661518.jpg",
+      "bytes": 463748,
+      "sha256": "02150d4a7a1266dc2fb3af2cfa86ef0cbf9cec7d1f7da40f4d64c3ee09a42948"
+    },
+    {
+      "path": "srg_apple_retraining/runs/apple_finetune/weights/best.pt",
+      "bytes": 5444442,
+      "sha256": "409510136589e954ce468a86c8cc8c8ab0a061668c023ba4eeefcb79c9c3926e"
+    },
+    {
+      "path": "workspace_calibration.npz",
+      "bytes": 2768,
+      "sha256": "6cadbdaa2997a2a085bb2d44506022ae07eaed0e99f8a2dafd78712b8f3bc11f"
+    },
+    {
+      "path": "workspace_calibration.py",
+      "bytes": 2743,
+      "sha256": "b4ade080354c0f2476f7d8372325a4c699b247bc9f7b517a6d160029b16db786"
+    }
+  ],
+  "missing": []
+}
